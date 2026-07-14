@@ -1,0 +1,2 @@
+Customer: Aryan Yadav | Phone: 7417395498 | Room: 101 | Category: Standard | Price: ?1500.0
+Customer: paridhi jhoshi | Phone: 1111111111 | Room: 102 | Category: Standard | Price: ?1500.0
